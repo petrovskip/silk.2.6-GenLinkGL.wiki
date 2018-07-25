@@ -1,6 +1,6 @@
 # silk.2.6-GenLinkGL
 ## Related Publications
-Learning Expressive Linkage Rules from Sparse Data. Petar Petrovski and ChrisBizer. Under review at the Semantic Web Journal (SWJ), 2018.
+Learning Expressive Linkage Rules from Sparse Data. Petar Petrovski and Christian Bizer. Under review at the Semantic Web Journal (SWJ), 2018.
 ## Running Example
 We provide three running examples: phones, headphones and tvs. Running any of the examples is a two step process.
 
